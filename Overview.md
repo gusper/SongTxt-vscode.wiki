@@ -2,7 +2,7 @@
 
 ## What is SongTxt?
 
-It's a [Visual Studio Code](https://code.visualstudio.com) extension that improves the experience around editing text file versions of songs including lyrics, chords, and guitar tabs. If you've ever dealt with chord files or guitar tabs like the ones found on [Ultimate Guitar](https://www.ultimate-guitar.com), then you may want to give SongTxt a try.
+It's a [Visual Studio Code](https://code.visualstudio.com) extension that improves the experience around editing text file versions of songs including lyrics, chords, and guitar tabs. If you've ever dealt with chord files or guitar tabs like the ones found on [Ultimate Guitar](https://www.ultimate-guitar.com), then you may want to give [SongTxt a try](https://marketplace.visualstudio.com/items?itemName=gusper.songtxt).
 
 ## Install SongTxt
 
