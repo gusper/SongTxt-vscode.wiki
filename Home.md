@@ -15,7 +15,7 @@ You can either [get it directly from the Visual Studio Marketplace](https://mark
 
 ## What does it look like?
 
-![Screenshot](https://i.imgur.com/FWrCtGM.gif)
+![Screenshot](https://i.imgur.com/gFU6lS8.png)
 
 # Features
 
